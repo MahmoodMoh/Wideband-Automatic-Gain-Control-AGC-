@@ -1,1 +1,1 @@
-
+# KiCad design file
