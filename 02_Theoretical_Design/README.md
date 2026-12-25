@@ -1,6 +1,7 @@
 # Theoretical design
 
-Upload the block diagram, design requirements, component selection rationale and design calculations.
+Will be added...
+
 
 ## Core principles
 
